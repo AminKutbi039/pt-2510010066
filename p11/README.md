@@ -8,10 +8,10 @@ dan dijalankan; yang berbeda hanya seberapa banyak fungsi yang sudah dirinci.
 
 | Berkas | Kegunaan |
 |---|---|
-| `rancangan_Kas_kelas.md` | Rancangan yang sudah terisi: masalah, data, bagan hierarki, tabel fungsi, rencana tahap, rencana uji |
-| `kas_kelas_tahap1.cpp` | Kerangka: `main` lengkap, enam fungsi masih stub (21 warning unused parameter) |
-| `kas_kelas_tahap2.cpp` | `bacaBulat`, `tampilkanAnggota`, `catatPembayaran`, `cetakrekap` dirinci; dua stub tersisa (9 warning) |
-| `kas_kelas_tahap3.cpp` | Lengkap, tanpa warning; `main` sama persis dengan tahap 1 |
+| `rancangan_kantin.md` | Rancangan yang sudah terisi: masalah, data, bagan hierarki, tabel fungsi, rencana tahap, rencana uji |
+| `kantin_tahap1.cpp` | Kerangka: `main` lengkap, enam fungsi masih stub (21 warning unused parameter) |
+| `kantin_tahap2.cpp` | `bacaBulat`, `tampilkanMenu`, `cetakRekap`, `indeksTerlaris` dirinci; dua stub tersisa (9 warning) |
+| `kantin_tahap3.cpp` | Lengkap, tanpa warning; `main` sama persis dengan tahap 1 |
 | `contoh_masukan.txt` | Satu sesi kasir: lihat menu, dua pembeli (dengan masukan salah), rekap, selesai |
 | `.vscode/`, `.gitignore` | Sama dengan pertemuan sebelumnya |
 
@@ -26,4 +26,6 @@ Lihat Modul Pertemuan 11 bagian E.
 
 ## Deklarasi AI
 
-Saya menggunakan bantuan ChatGPT untuk membantu memahami materi dan memeriksa penjelasan program. Kode dan hasil akhir tetap perlu saya pelajari serta uji agar saya memahami cara kerja program.
+Tuliskan AI yang digunakan, prompt, dan umpan balik AI
+
+saya tidak pake ai
